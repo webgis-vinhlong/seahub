@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#082c33" />
+    <meta name="description" content="SeaHub — nền tảng mô phỏng IoT, nhật ký số và truy xuất nguồn gốc QR/RFID cho mô hình nuôi hàu." />
+    <title>SeaHub · Trạm vận hành nuôi hàu số</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#app-content">Chuyển đến nội dung</a>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M7 27c7-7 13-7 20 0 5 5 10 5 14 0v8c-6 5-12 4-18-1-5-4-9-4-16 1z"/><path class="shell" d="M14 22c0-9 5-15 10-15s10 6 10 15c-6-4-14-4-20 0z"/></svg>
+          </div>
+          <div><strong>SeaHub</strong><span>Oyster Intelligence</span></div>
+        </div>
+        <nav class="nav" aria-label="Điều hướng chính">
+          <button class="nav-item active" data-page="overview"><span class="nav-icon">01</span><span>Tổng quan</span></button>
+          <button class="nav-item" data-page="sensors"><span class="nav-icon">02</span><span>Trạm IoT</span><b class="nav-dot" title="Đang trực tuyến"></b></button>
+          <button class="nav-item" data-page="lots"><span class="nav-icon">03</span><span>Lô & module</span></button>
+          <button class="nav-item" data-page="journal"><span class="nav-icon">04</span><span>Nhật ký số</span></button>
+          <button class="nav-item" data-page="trace"><span class="nav-icon">05</span><span>QR / RFID</span></button>
+          <button class="nav-item" data-page="analytics"><span class="nav-icon">06</span><span>Phân tích</span></button>
+          <button class="nav-item" data-page="reports"><span class="nav-icon">07</span><span>Báo cáo</span></button>
+        </nav>
+        <div class="sidebar-foot">
+          <div class="sync-card"><span class="signal"></span><div><b>Đồng bộ cục bộ</b><small id="sync-time">Vừa cập nhật</small></div></div>
+          <p>Đề tài B4.5 · Bản mô phỏng</p>
+        </div>
+      </aside>
+
+      <main id="app-content" class="main" tabindex="-1">
+        <header class="topbar">
+          <button class="icon-btn menu-btn" id="menu-toggle" aria-label="Mở điều hướng">☰</button>
+          <div class="title-group"><p id="eyebrow">TRUNG TÂM ĐIỀU HÀNH</p><h1 id="page-title">Tổng quan vùng nuôi</h1></div>
+          <div class="top-actions">
+            <div class="live-pill"><i></i><span>Dữ liệu trực tiếp</span><b id="clock">--:--:--</b></div>
+            <button class="icon-btn" id="theme-toggle" aria-label="Đổi giao diện sáng tối">◐</button>
+            <button class="avatar" aria-label="Tài khoản quản trị">LN</button>
+          </div>
+        </header>
+        <section id="page-root" class="page-root" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <div id="modal" class="modal" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" data-close-modal aria-label="Đóng">×</button>
+        <div id="modal-content"></div>
+      </section>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <noscript>SeaHub cần JavaScript để mô phỏng dữ liệu và tương tác.</noscript>
+  </body>
+</html>

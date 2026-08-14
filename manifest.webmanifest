@@ -1,0 +1,11 @@
+{
+  "name": "SeaHub — Trạm vận hành nuôi hàu số",
+  "short_name": "SeaHub",
+  "description": "Mô phỏng IoT, nhật ký số và truy xuất QR/RFID cho mô hình nuôi hàu.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f3",
+  "theme_color": "#082c33",
+  "icons": [{"src":"assets/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
