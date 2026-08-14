@@ -7,3 +7,5 @@ node_modules/
 .playwright-tmp/
 seahub-desktop.png
 seahub-mobile.png
+upload/
+doc_extract.txt

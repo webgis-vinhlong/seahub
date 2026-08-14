@@ -1,0 +1,9 @@
+{
+  "name": "seahub",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Mô phỏng chuỗi sáu nhiệm vụ nuôi hàu thông minh",
+  "scripts": {
+    "test": "node --check app.js && node --check service-worker.js && node tests/smoke.js"
+  }
+}

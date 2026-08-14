@@ -1,4 +1,4 @@
-const CACHE = "seahub-v1";
+const CACHE = "seahub-v2";
 const CORE = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.webmanifest", "./assets/favicon.svg"];
 
 self.addEventListener("install", event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE))));

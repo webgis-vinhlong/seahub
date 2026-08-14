@@ -6,6 +6,19 @@ SeaHub là ứng dụng web mô phỏng hệ thống IoT, nhật ký số và tr
 
 > **Phạm vi bản này:** toàn bộ số liệu là dữ liệu giả định phục vụ trình diễn UI/UX và kiểm chứng quy trình. Chỉ số rủi ro không phải chẩn đoán bệnh, kết luận khoa học hay chứng nhận an toàn thực phẩm.
 
+## Dashboard chuỗi 6 nhiệm vụ
+
+Phiên bản 2.0 mô phỏng đầy đủ pipeline 42 tháng, tổng kinh phí 2.500 triệu đồng theo hồ sơ thuyết minh:
+
+1. **NV1 — Khảo sát nền:** 6–9 điểm, 30–50 phiếu tham vấn, AHP chọn điểm và thiết kế ba nghiệm thức.
+2. **NV2 — Giá thể và bè nổi:** 1–2 công thức tối ưu, 180–250 giá thể, ba module bè và thử ngâm mặn 30–180 ngày.
+3. **NV3 — Sinh học hàu:** ba nghiệm thức, 3–4 lần lặp, theo dõi 8–12 tháng, tối thiểu 24 đợt nước và sáu đợt lab.
+4. **NV4 — Microbiome/biofilm:** 60–90 mẫu 16S, 80–150 chủng phân lập và 30–50 chủng định danh.
+5. **NV5 — IoT và truy xuất:** bus dữ liệu thời gian thực, nhật ký số, QR/RFID, QC và xuất báo cáo.
+6. **NV6 — LCA/CBA:** kiểm kê vòng đời, bốn kịch bản kinh tế, chuỗi giá trị, quy trình và chuyển giao.
+
+Mỗi nhiệm vụ có trang dashboard riêng, năm bước quy trình, thông số kỹ thuật, sản phẩm, rủi ro và popup hồ sơ. Trang điều hành hiển thị trực tiếp quan hệ đầu ra–đầu vào giữa các nhiệm vụ.
+
 ## Trải nghiệm nhanh
 
 - **Dashboard vận hành:** KPI, cảnh báo, xu thế 24 giờ và sơ đồ vùng nuôi.
@@ -16,6 +29,7 @@ SeaHub là ứng dụng web mô phỏng hệ thống IoT, nhật ký số và tr
 - **Phân tích:** chất lượng dữ liệu, ngoại lệ, tuân thủ nhật ký và so sánh nghiệm thức.
 - **Báo cáo:** CSV, Excel-compatible SpreadsheetML, JSON và bố cục in/lưu PDF.
 - **PWA:** giao diện responsive, chế độ sáng/tối và bộ nhớ đệm ngoại tuyến cho tệp lõi.
+- **Trực quan khoa học:** sơ đồ vùng khảo sát, module bè nổi, hình thái hàu, cộng đồng 16S và vòng LCA/CBA bằng SVG tự dựng, không phụ thuộc ảnh độc quyền.
 
 ## Chạy cục bộ
 
